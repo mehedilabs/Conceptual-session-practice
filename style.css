@@ -3,6 +3,9 @@
   margin: 0;
 
 }
+section{
+  padding:80px 8%;
+}
 .coffee-color{
   color: #e9b44c;
 }
@@ -32,10 +35,10 @@ header{
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
-display: grid;
-justify-content: center;
-align-items: center;
-}
+ display: grid;
+ justify-content: center;
+ align-items: center;
+ }
 .header-content{
 color:white;
 text-align: center;
@@ -49,5 +52,35 @@ padding: 5px;
 margin: 10px auto;
 border-radius: 18px;
 background-color:#e9b44c ;
+}
+.our-story{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+}
+.our-story div img{
+  width: 100%;
+  border-radius: 12px;
+}
+.our-story .right-side{
+  display: grid;
+  align-items: center;
+ 
+}
 
+.right-side div h2{
+padding-bottom: 12px;
+}
+
+.right-side div h2{
+padding-bottom: 12px;
+}
+.right-side div p{
+padding-bottom: 12px;
+}
+.right-side div button{
+padding: 10px 12px;
+border-radius: 18px;
+background-color:#e9b44c;
+border: none;
 }
