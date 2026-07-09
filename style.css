@@ -25,3 +25,29 @@ padding:10px 8%;
   text-decoration: none;
   color:#dfdfdf;
 }
+
+header{
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url('./image/bg-image.avif');
+  height: 90vh;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+display: grid;
+justify-content: center;
+align-items: center;
+}
+.header-content{
+color:white;
+text-align: center;
+display: grid;
+gap:10px;
+}
+
+.header-content button{
+display: block;
+padding: 5px;
+margin: 10px auto;
+border-radius: 18px;
+background-color:#e9b44c ;
+
+}
